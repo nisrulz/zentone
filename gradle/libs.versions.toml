@@ -6,7 +6,7 @@ kotlin = "2.5.0"
 # https://github.com/google/ksp/releases
 ksp = "2.3.14"
 coroutinesCore = "1.11.0"
-mockk = "1.14.11"
+mockk = "1.14.13"
 #endregion
 
 #region ---- Android Core
