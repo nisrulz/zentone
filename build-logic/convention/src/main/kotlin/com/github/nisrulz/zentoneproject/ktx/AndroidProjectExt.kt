@@ -27,6 +27,7 @@ private fun Project.configureAndroid(ext: CommonExtension) {
         -> {
             ext.apply {
                 compileSdk = BuildSdkInfo.COMPILE_SDK_VERSION
+                compileSdkMinor = BuildSdkInfo.COMPILE_SDK_MINOR_VERSION
 
                 defaultConfig.minSdk = BuildSdkInfo.MIN_SDK_VERSION
                 defaultConfig.testInstrumentationRunner =
